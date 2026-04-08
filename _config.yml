@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) — Pages 설정에서 Source: Deploy from a branch, Branch: main, / (root)
+title: "Future CV"
+description: "가상의 미래 이력서 (오픈소스소프트웨어실습)"
+theme: jekyll-theme-minimal
